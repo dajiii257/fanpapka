@@ -1,0 +1,10 @@
+python-telegram-bot>=20.0
+aiohttp
+apscheduler
+aiosqlite
+httpx
+python-dotenv
+fastapi
+uvicorn
+hypothesis
+FunPayAPI

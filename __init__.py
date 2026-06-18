@@ -1,0 +1,1 @@
+# FanPay–PlayRock Analyzer
